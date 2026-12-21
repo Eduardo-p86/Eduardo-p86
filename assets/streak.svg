@@ -10,7 +10,7 @@ text{font-family:'Segoe UI',Ubuntu,Sans-Serif}
 <line x1="200" y1="30" x2="200" y2="140" stroke="#2a2840"/>
 <line x1="400" y1="30" x2="400" y2="140" stroke="#2a2840"/>
 <g class="c" style="animation-delay:0.0s">
-<text class="n" x="100" y="80" text-anchor="middle" fill="#a9fef7">58</text>
+<text class="n" x="100" y="80" text-anchor="middle" fill="#a9fef7">57</text>
 <text class="l" x="100" y="125" text-anchor="middle">Total de contribuições</text>
 <text class="s" x="100" y="145" text-anchor="middle">desde 8 mai 2026</text>
 </g>
